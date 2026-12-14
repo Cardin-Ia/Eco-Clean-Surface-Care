@@ -24,7 +24,7 @@
   --header-h:76px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 24px);-webkit-text-size-adjust:100%}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 24px);-webkit-text-size-adjust:100%}
 body{margin:0;font:500 1.02rem/1.7 var(--font);color:var(--text);background:var(--paper);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 body.no-scroll{overflow:hidden}
 h1,h2,h3,h4{font-family:var(--font);color:var(--ink);line-height:1.08;letter-spacing:-.025em;margin:0 0 .5em;font-weight:800}
@@ -184,7 +184,7 @@ button{font:inherit}
 .feature-image img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
 .feature-card:hover .feature-image img{transform:scale(1.07)}
 .feature-body{padding:1.6rem 1.7rem 1.8rem;display:flex;flex-direction:column;flex:1}
-.feature-body h3{font-size:1.45rem}
+.feature-body h2{font-size:1.45rem}
 .feature-body p{color:var(--muted);margin:0 0 1.4rem;flex:1}
 .link-arrow{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;color:var(--ink);font-size:.95rem}
 .link-arrow i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);font-size:.8rem;transition:transform .4s var(--ease)}
@@ -440,4 +440,4 @@ button{font:inherit}
 
 /* Privacy notice under the contact form */
 .form-privacy{margin:.25rem 0 1rem;font-size:.85rem;color:var(--muted)}
-.form-privacy a{color:var(--green)}
+.form-privacy a{color:var(--forest)}
