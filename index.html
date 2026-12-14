@@ -398,6 +398,8 @@
             <input type="hidden" name="_captcha" value="false">
             <input type="hidden" name="_template" value="table">
             <input type="hidden" name="_next" value="https://ecocleansurfacecare.com/#contact">
+            <!-- Spam trap: people never see or fill this; FormSubmit discards submissions that do. -->
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 
             <div class="form-grid">
               <div class="field"><input type="text" name="first_name" id="f-first" placeholder=" " autocomplete="given-name" required><label for="f-first">First Name</label><span class="err">Please enter your first name.</span></div>
@@ -418,6 +420,7 @@
               <div class="field full"><textarea name="message" id="f-message" rows="5" placeholder=" " required></textarea><label for="f-message">Message</label><span class="err">Please write a short message.</span></div>
             </div>
 
+            <p class="form-privacy">We only use your details to reply to you. See our <a href="privacy.html">Privacy Policy</a>.</p>
             <button type="submit" class="btn btn-lime btn-lg btn-block submit-btn"><span>Submit</span><i class="fa-solid fa-paper-plane"></i></button>
           </form>
         </div>
@@ -439,7 +442,7 @@
         <img src="logo.png" alt="Eco Clean Surface Care logo" width="912" height="273" loading="lazy" />
       </div>
       <nav class="footer-nav" aria-label="Footer">
-        <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#contact">Contact Us</a>
+        <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#contact">Contact Us</a><a href="privacy.html">Privacy Policy</a>
       </nav>
       <div class="footer-icons">
         <a href="https://www.facebook.com/Ecocleansurfacecare/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>

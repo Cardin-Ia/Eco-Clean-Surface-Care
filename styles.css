@@ -437,3 +437,7 @@ button{font:inherit}
   .hero-title .w>span{transform:none}
   #bubbles{display:none}
 }
+
+/* Privacy notice under the contact form */
+.form-privacy{margin:.25rem 0 1rem;font-size:.85rem;color:var(--muted)}
+.form-privacy a{color:var(--green)}
